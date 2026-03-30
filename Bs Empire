@@ -1,0 +1,7 @@
+function updateCart() {
+    const total = cart.reduce((a, b) => a + b.price * b.qty, 0);
+    const shipping = total > 500 ? 0 : 50; // Added a shipping logic
+    
+    document.getElementById('cartTotal').textContent = 'R ' + (total + shipping).toFixed(2);
+    // ... rest of your code
+}
